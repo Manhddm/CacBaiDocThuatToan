@@ -5,7 +5,8 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "sync": "node ../scripts/sync-content.js --sync-assets"
   },
   "keywords": ["algorithms", "vietnamese", "education", "computer-science"],
   "author": "CacBaiDocThuatToan",
